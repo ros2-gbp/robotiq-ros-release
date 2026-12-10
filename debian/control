@@ -1,0 +1,12 @@
+Source: ros-rolling-robotiq-controllers
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-cmake, ros-rolling-ament-cmake-gtest <!nocheck>, ros-rolling-ament-lint-auto <!nocheck>, ros-rolling-ament-lint-common <!nocheck>, ros-rolling-controller-interface, ros-rolling-hardware-interface, ros-rolling-parallel-gripper-controller, ros-rolling-rclcpp-action, ros-rolling-realtime-tools, ros-rolling-robotiq-driver, ros-rolling-robotiq-msgs, ros-rolling-robotiq-test-support <!nocheck>, ros-rolling-ros-environment, ros-rolling-sensor-msgs, ros-rolling-std-srvs, ros-rolling-tinyxml2-vendor, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_controllers/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-robotiq-controllers
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-controller-interface, ros-rolling-hardware-interface, ros-rolling-parallel-gripper-controller, ros-rolling-rclcpp-action, ros-rolling-realtime-tools, ros-rolling-robotiq-driver, ros-rolling-robotiq-msgs, ros-rolling-sensor-msgs, ros-rolling-std-srvs, ros-rolling-tinyxml2-vendor, ros-rolling-ros-workspace
+Description: Controllers for the Robotiq gripper.
