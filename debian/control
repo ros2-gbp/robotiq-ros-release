@@ -1,0 +1,12 @@
+Source: ros-rolling-robotiq-description
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), python3-numpy <!nocheck>, python3-pytest <!nocheck>, python3-scipy <!nocheck>, python3-yaml <!nocheck>, ros-rolling-ament-cmake, ros-rolling-ament-cmake-pytest <!nocheck>, ros-rolling-ament-cmake-python, ros-rolling-ament-index-python <!nocheck>, ros-rolling-ament-lint-auto <!nocheck>, ros-rolling-ament-lint-common <!nocheck>, ros-rolling-xacro <!nocheck>, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_description/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-robotiq-description
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-joint-state-broadcaster, ros-rolling-joint-state-publisher-gui, ros-rolling-launch, ros-rolling-launch-ros, ros-rolling-parallel-gripper-controller, ros-rolling-robot-state-publisher, ros-rolling-robotiq-controllers, ros-rolling-ros2-control, ros-rolling-rviz2, ros-rolling-urdf, ros-rolling-xacro, ros-rolling-ros-workspace
+Description: URDF and xacro description package for the Robotiq gripper.
