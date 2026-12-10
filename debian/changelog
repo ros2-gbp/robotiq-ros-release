@@ -1,0 +1,13 @@
+ros-lyrical-robotiq-msgs (1.4.1-1resolute) resolute; urgency=high
+
+  * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-lyrical-robotiq-msgs (1.4.0-1resolute) resolute; urgency=high
+
+
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+
