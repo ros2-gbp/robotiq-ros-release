@@ -1,0 +1,13 @@
+ros-jazzy-robotiq-msgs (1.4.1-1bookworm) bookworm; urgency=high
+
+  * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-jazzy-robotiq-msgs (1.4.0-1bookworm) bookworm; urgency=high
+
+
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+
