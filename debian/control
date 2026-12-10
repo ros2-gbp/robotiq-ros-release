@@ -1,0 +1,12 @@
+Source: ros-rolling-robotiq-grippers-sdk-vendor
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-cmake, ros-rolling-ament-cmake-vendor-package, ros-rolling-ros-workspace
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/grippers
+Standards-Version: 3.9.2
+
+Package: ros-rolling-robotiq-grippers-sdk-vendor
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-ros-workspace
+Description: Builds the Robotiq grippers C++ SDK (github.com/robotiq/robotiq-sdk, grippers/) at a pinned version, for the ROS packages that use it.
