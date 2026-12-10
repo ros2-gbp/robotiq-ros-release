@@ -1,0 +1,13 @@
+ros-rolling-robotiq-tactile-sdk-vendor (1.4.1-1resolute) resolute; urgency=high
+
+  * Builds robotiq-sdk v3.2.0, whose TSF-85 SDK uses the grippers' serial transport instead of libserialport. The ``libserialport-dev`` dependency is gone, so the package also installs on RHEL 8.
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-rolling-robotiq-tactile-sdk-vendor (1.4.0-1resolute) resolute; urgency=high
+
+  * First release.
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+
