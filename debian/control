@@ -1,0 +1,12 @@
+Source: ros-rolling-robotiq-driver
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-clang-format <!nocheck>, ros-rolling-ament-clang-tidy <!nocheck>, ros-rolling-ament-cmake, ros-rolling-ament-cmake-copyright <!nocheck>, ros-rolling-ament-cmake-gmock <!nocheck>, ros-rolling-ament-cmake-lint-cmake <!nocheck>, ros-rolling-ament-lint-auto <!nocheck>, ros-rolling-ament-lint-common <!nocheck>, ros-rolling-hardware-interface, ros-rolling-lifecycle-msgs, ros-rolling-pluginlib, ros-rolling-rclcpp, ros-rolling-rclcpp-lifecycle, ros-rolling-robotiq-grippers-sdk-vendor, ros-rolling-robotiq-test-support <!nocheck>, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_driver/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-robotiq-driver
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-hardware-interface, ros-rolling-lifecycle-msgs, ros-rolling-pluginlib, ros-rolling-rclcpp, ros-rolling-rclcpp-lifecycle, ros-rolling-robotiq-grippers-sdk-vendor, ros-rolling-ros-workspace
+Description: ROS2 driver package for the Robotiq gripper.
