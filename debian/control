@@ -1,0 +1,12 @@
+Source: ros-jazzy-robotiq-test-support
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-gtest, ros-jazzy-ament-lint-auto <!nocheck>, ros-jazzy-ament-lint-common <!nocheck>, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_test_support/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-robotiq-test-support
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-ament-cmake-gtest, ros-jazzy-rclcpp, ros-jazzy-rcpputils, ros-jazzy-ros-workspace
+Description: Shared gtest main for the test suites that create nodes.
