@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robotiq_tsf</name>
+  <version>1.4.1</version>
+  <!-- Humble EOL: simplify the distro list below. -->
+  <description>ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jazzy, Lyrical).</description>
+
+  <maintainer email="ros@robotiq.com">Robotiq</maintainer>
+
+  <author email="jean-philippe.roberge@etsmtl.ca">Jean-Philippe Roberge</author>
+  <author email="j.kwiatkowski@robotiq.com">Jen Kwiatkowski</author>
+
+  <license>BSD-3-Clause</license>
+  <!-- Vendored x-io Fusion AHRS sources. -->
+  <license file="third_party/fusion/LICENSE.md">MIT</license>
+
+  <url type="website">https://github.com/ets-laboratory/tactilesensors4</url>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <build_depend>rosidl_default_generators</build_depend>
+
+  <build_export_depend>rosidl_default_generators</build_export_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>ament_index_cpp</depend>
+
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- Quaternion algebra in the AHRS/algorithms library (header-only). -->
+  <depend>eigen</depend>
+
+  <!-- The tactile sensors SDK, linked by poll_data_sdk_node. -->
+  <depend>robotiq_tactile_sdk_vendor</depend>
+
+  <!-- tactile_viz_node (Python RViz visualization) + its launch/rviz. -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <!-- gripper_tactile_viz.launch.py includes the gripper bringup. -->
+  <exec_depend>robotiq_description</exec_depend>
+
+  <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>ament_index_python</test_depend>
+  <test_depend>python3-pytest</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
