@@ -1,0 +1,12 @@
+Source: ros-rolling-robotiq-test-support
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-rolling-ament-cmake, ros-rolling-ament-cmake-gtest, ros-rolling-ament-lint-auto <!nocheck>, ros-rolling-ament-lint-common <!nocheck>, ros-rolling-rclcpp, ros-rolling-rcpputils, ros-rolling-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_test_support/#rolling
+Standards-Version: 3.9.2
+
+Package: ros-rolling-robotiq-test-support
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-rolling-ament-cmake-gtest, ros-rolling-rclcpp, ros-rolling-rcpputils, ros-rolling-ros-workspace
+Description: Shared gtest main for the test suites that create nodes.
