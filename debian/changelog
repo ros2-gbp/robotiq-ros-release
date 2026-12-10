@@ -1,0 +1,13 @@
+ros-lyrical-robotiq-tsf (1.4.1-1trixie) trixie; urgency=high
+
+  * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-lyrical-robotiq-tsf (1.4.0-1trixie) trixie; urgency=high
+
+  * ``tsf_driver.launch.py`` defaults to ``poll_data_sdk_node``; the previous default named a node the package no longer builds.
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+
