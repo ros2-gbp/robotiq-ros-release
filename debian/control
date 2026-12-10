@@ -1,0 +1,12 @@
+Source: ros-lyrical-robotiq-driver
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-clang-format <!nocheck>, ros-lyrical-ament-clang-tidy <!nocheck>, ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-copyright <!nocheck>, ros-lyrical-ament-cmake-gmock <!nocheck>, ros-lyrical-ament-cmake-lint-cmake <!nocheck>, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-hardware-interface, ros-lyrical-lifecycle-msgs, ros-lyrical-pluginlib, ros-lyrical-rclcpp, ros-lyrical-rclcpp-lifecycle, ros-lyrical-robotiq-grippers-sdk-vendor, ros-lyrical-robotiq-test-support <!nocheck>, ros-lyrical-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_driver/#lyrical
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-robotiq-driver
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-hardware-interface, ros-lyrical-lifecycle-msgs, ros-lyrical-pluginlib, ros-lyrical-rclcpp, ros-lyrical-rclcpp-lifecycle, ros-lyrical-robotiq-grippers-sdk-vendor, ros-lyrical-ros-workspace
+Description: ROS2 driver package for the Robotiq gripper.
