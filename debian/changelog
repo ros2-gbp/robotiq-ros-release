@@ -1,0 +1,13 @@
+ros-lyrical-robotiq-test-support (1.4.1-1trixie) trixie; urgency=high
+
+
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-lyrical-robotiq-test-support (1.4.0-1trixie) trixie; urgency=high
+
+  * First release.
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+

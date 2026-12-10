@@ -1,0 +1,12 @@
+Source: ros-lyrical-robotiq-test-support
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-gtest, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-rcpputils, ros-lyrical-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_test_support/#lyrical
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-robotiq-test-support
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-ament-cmake-gtest, ros-lyrical-rclcpp, ros-lyrical-rcpputils, ros-lyrical-ros-workspace
+Description: Shared gtest main for the test suites that create nodes.
