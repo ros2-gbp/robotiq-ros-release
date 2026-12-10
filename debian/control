@@ -1,0 +1,12 @@
+Source: ros-humble-robotiq-controllers
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-humble-ament-cmake, ros-humble-ament-cmake-gtest <!nocheck>, ros-humble-ament-lint-auto <!nocheck>, ros-humble-ament-lint-common <!nocheck>, ros-humble-controller-interface, ros-humble-gripper-controllers, ros-humble-hardware-interface, ros-humble-rclcpp-action, ros-humble-realtime-tools, ros-humble-robotiq-driver, ros-humble-robotiq-msgs, ros-humble-robotiq-test-support <!nocheck>, ros-humble-ros-environment, ros-humble-sensor-msgs, ros-humble-std-srvs, ros-humble-tinyxml2-vendor, ros-humble-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_controllers/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-robotiq-controllers
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-controller-interface, ros-humble-gripper-controllers, ros-humble-hardware-interface, ros-humble-rclcpp-action, ros-humble-realtime-tools, ros-humble-robotiq-driver, ros-humble-robotiq-msgs, ros-humble-sensor-msgs, ros-humble-std-srvs, ros-humble-tinyxml2-vendor, ros-humble-ros-workspace
+Description: Controllers for the Robotiq gripper.
