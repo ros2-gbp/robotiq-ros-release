@@ -1,0 +1,12 @@
+Source: ros-humble-robotiq-test-support
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-humble-ament-cmake, ros-humble-ament-cmake-gtest, ros-humble-ament-lint-auto <!nocheck>, ros-humble-ament-lint-common <!nocheck>, ros-humble-rclcpp, ros-humble-rcpputils, ros-humble-ros-workspace
+Homepage: https://index.ros.org/p/robotiq_test_support/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-robotiq-test-support
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-humble-ament-cmake-gtest, ros-humble-rclcpp, ros-humble-rcpputils, ros-humble-ros-workspace
+Description: Shared gtest main for the test suites that create nodes.
