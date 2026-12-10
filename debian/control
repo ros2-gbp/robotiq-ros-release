@@ -1,0 +1,12 @@
+Source: ros-lyrical-robotiq-tactile-sdk-vendor
+Section: misc
+Priority: optional
+Maintainer: "Robotiq" <ros@robotiq.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-vendor-package, ros-lyrical-ros-workspace
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/tsf
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-robotiq-tactile-sdk-vendor
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-ros-workspace
+Description: Builds the Robotiq tactile sensors C++ SDK (github.com/robotiq/robotiq-sdk, tsf/) at a pinned release, for the ROS packages that use it.
