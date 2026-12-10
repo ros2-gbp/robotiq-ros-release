@@ -1,0 +1,13 @@
+ros-rolling-robotiq-grippers-sdk-vendor (1.4.1-1trixie) trixie; urgency=high
+
+  * Builds robotiq-sdk v3.2.0.
+
+ -- "Robotiq" <ros@robotiq.com>  Tue, 24 Nov 2026 05:00:00 -0000
+
+ros-rolling-robotiq-grippers-sdk-vendor (1.4.0-1trixie) trixie; urgency=high
+
+  * First release.
+
+ -- "Robotiq" <ros@robotiq.com>  Fri, 20 Nov 2026 05:00:00 -0000
+
+
